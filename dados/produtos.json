@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nome": "Açaí",
+        "unidade": "kg"
+    },
+    {
+        "id": 2,
+        "nome": "Açúcar",
+        "unidade": "kg"
+    }
+]

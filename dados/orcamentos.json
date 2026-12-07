@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "fornecedor_id": 1,
+        "produto_id": 1,
+        "preco_unitario_centavos": 1500,
+        "frete_centavos": 500,
+        "prazo_entrega_dias": 5,
+        "prazo_pagamento_dias": 10,
+        "data_registro": "2026-12-04"
+    },
+    {
+        "id": 2,
+        "fornecedor_id": 2,
+        "produto_id": 1,
+        "preco_unitario_centavos": 1350,
+        "frete_centavos": 200,
+        "prazo_entrega_dias": 4,
+        "prazo_pagamento_dias": 7,
+        "data_registro": "2026-12-04"
+    },
+    {
+        "id": 3,
+        "fornecedor_id": 3,
+        "produto_id": 2,
+        "preco_unitario_centavos": 560,
+        "frete_centavos": 1200,
+        "prazo_entrega_dias": 5,
+        "prazo_pagamento_dias": 17,
+        "data_registro": "2026-12-04"
+    }
+]

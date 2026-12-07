@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nome": "Distribuidora Central",
+        "telefone": "85999999999"
+    },
+    {
+        "id": 2,
+        "nome": "Fornecedor Teste",
+        "telefone": "85988888888"
+    },
+    {
+        "id": 3,
+        "nome": "Comercial Nordeste",
+        "telefone": "85977776666"
+    }
+]
